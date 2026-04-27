@@ -1,0 +1,8 @@
+{
+  "name": "Prateek Singh - Luxury Photography Portfolio",
+  "description": "A high-end, cinematic photography portfolio with smooth animations, elegant typography, and a premium visual language.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
